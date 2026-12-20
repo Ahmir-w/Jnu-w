@@ -91,9 +91,9 @@ To use a single input file, set `CONFIG["dataset"]` to its path and set `train_f
 
 Dataset references
 
-- [ShareGPT](https://huggingface.co/datasets/shareAI/ShareGPT-Chinese-English-90k)
-- [Chinese-Alpaca](https://github.com/LC1332/Chinese-alpaca-lora)
-- [Chinese medical dialogue corpus reference](https://www.aclweb.org/anthology/2020.acl-main.635/)
+- ShareGPT: https://huggingface.co/datasets/shareAI/ShareGPT-Chinese-English-90k
+- Chinese-Alpaca: https://github.com/LC1332/Chinese-alpaca-lora
+- Chinese Medical Dialogue Data / ChineseMDD-style corpus: https://www.aclweb.org/anthology/2020.acl-main.635/
 
 ## Execution Order
 
