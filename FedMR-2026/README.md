@@ -117,8 +117,8 @@ Edit `src/fedmr_2026/config.py` before launching the experiment. The main script
 
 | Setting | Default | Purpose |
 |---|---|---|
-| `DEFAULT_BASE_URL` | `http://219.222.20.79:30578` | Shared inference gateway |
-| `model` | `None` | Discover the model or specify its exact gateway ID |
+| `DEFAULT_BASE_URL` | `Your API interface` | Shared inference gateway |
+| `model` | `Your model` | Discover the model or specify its exact gateway ID |
 | `MPNET_DIR` | Empty string | Search local paths, including `models/all-mpnet-base-v2/` |
 | `fed_backbone` | `None` | Optionally use a local causal model for hidden-state encoding |
 | `fed_devices` | 4 | Requested number of federated clients |
@@ -126,7 +126,7 @@ Edit `src/fedmr_2026/config.py` before launching the experiment. The main script
 | `subset_size` | 15000 | Maximum active subset size |
 | `policy_epochs` | 4 | Policy training epochs |
 | `fed_budget` | 30 | Cost budget per selection action |
-| `fusion` | 0.5 | Weight assigned to the kNN probability |
+| `fusion` | 0.4 | Weight assigned to the kNN probability |
 | `answer_limit` | 0 | Score complete answers |
 | `fed_only` | `False` | Set to `True` to run only Scene 8 |
 
