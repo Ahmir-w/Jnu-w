@@ -8,3 +8,4 @@ sentence-transformers>=2.2
 transformers>=4.36
 matplotlib>=3.7
 tqdm>=4.66
+ray=3.10
