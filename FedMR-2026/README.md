@@ -1,7 +1,5 @@
 # FedMR: Federated Memory Refinement for Resource-Constrained On-Device LLM Inference
 
-This is the modular edition of `VLDB-R3-15-FedMR-v2.py`. Run all commands from `Jnu-w-main/FedMR-2026/`. Edit `src/fedmr_2026/config.py` before running. The default experiment reports nine perplexity scores in the original order. Data, model weights and credentials are external.
-
 本项目按参考仓库拆分了用户提供的 V2 脚本。算法、默认网关、数据划分方式与场景编号沿用该文件。只需修改一处配置并启动主脚本。下文所有路径以解压后的 `FedMR-2026/` 为基准。
 
 ## Requirements · 环境准备
@@ -16,7 +14,7 @@ python3 -m pip install -r requirements.txt
 python3 scripts/test_federated_privacy.py
 ```
 
-若已在系统环境安装专用 PyTorch，请在能导入该版本的环境中安装其余依赖。测试脚本不访问推理网关，不读取真实数据。它检查参数差量形状、裁剪与噪声以及缓存更新的加权聚合。通过测试不代表获得正式差分隐私保证。
+若已在系统环境安装专用 PyTorch，请在能导入该版本的环境中安装其余依赖。
 
 ### Gateway and encoder · 网关与编码器
 
