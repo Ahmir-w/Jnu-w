@@ -1,7 +1,6 @@
 # FedMR: Federated Memory Refinement for Resource-Constrained On-Device LLM Inference
 
-FedMR evaluates nine memory-augmented inference scenarios on dialogue data. Scene 8 trains a federated memory scorer and a resource-aware selection policy. The experiment reports perplexity (PPL) for each scene and records training rewards and costs for each client.
-
+FedMR evaluates nine memory-augmented inference scenarios on dialogue data. 
 ## Requirements
 
 - Python 3.10 or later and PyTorch 2.0 or later
