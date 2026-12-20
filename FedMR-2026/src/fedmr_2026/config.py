@@ -12,10 +12,10 @@ os.environ["TRANSFORMERS_OFFLINE"] = "1"
 ROOT = Path(__file__).resolve().parents[2]
 
 
-DATA = Path("/home/WangZP/DaiMa/kdd2026-dataset/dataset_category/Arts_and_Entertainment")
+DATA = Path("/home/WangZP/DaiMa/kdd2026-dataset/dataset_category/Arts_and_Entertainment")#your path
 
 
-DEFAULT_BASE_URL = "http://219.222.20.79:30578"
+DEFAULT_BASE_URL = "http://219.222.20.79:30259"#your api 
 
 
 CONFIG = dict(
@@ -41,7 +41,7 @@ CONFIG = dict(
     fed_budget=30.0,
     policy_epochs=4,
     feedback_delay=1,
-    fusion=0.5,
+    fusion=0.4,
     fed_terms=None,
     mlpm_backbone=None,
     mlpm_layer=None,
